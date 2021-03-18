@@ -120,6 +120,7 @@ for sample in `cat genome_list`; do anvi-get-sequences-for-gene-calls -c $sample
 ```
 for sample in `cat genome_list`; do sed 's/>/>g/gi' $sample > $sample.fix.fasta; done
 ```
-- Functional annotation with eggnog-mapper (emapper-2.0.1b-2-g816e190) and diamond (v0.9.24.125)
-
+- Functional annotation with `eggnog-mapper` (emapper-2.0.1b-2-g816e190) and diamond (v0.9.24.125)
+```
 for sample in `cat genome_call_list`; do /media/disk2/software/eggnog-mapper/emapper.py -i $sample --output $sample.eggnog -m diamond --cpu 32 ; done
+```
