@@ -25,10 +25,10 @@ anvi-gen-genomes-storage --external-genomes genome_path --gene-caller prodigal -
 ```
 ## Results summary
 
-<details><summary>CLICK ME</summary>
+<details><summary>Click me</summary>
 <p>
 
-python
+```python
 print("* C1 is stored with 4,287 genes (1 of which were partial)
 * C10 is stored with 3,499 genes (1 of which were partial)                         
 * C11 is stored with 3,424 genes (1 of which were partial)                         
@@ -111,8 +111,5 @@ Number of partial gene calls .................: 2,816")
 </p>
 </details>
 
-Test
 ```
 
-
-```
