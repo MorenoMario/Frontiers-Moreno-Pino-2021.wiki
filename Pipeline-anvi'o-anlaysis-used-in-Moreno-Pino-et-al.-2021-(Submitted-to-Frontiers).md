@@ -124,3 +124,6 @@ for sample in `cat genome_list`; do sed 's/>/>g/gi' $sample > $sample.fix.fasta;
 ```
 for sample in `cat genome_call_list`; do /media/disk2/software/eggnog-mapper/emapper.py -i $sample --output $sample.eggnog -m diamond --cpu 32 ; done
 ```
+```
+checkm lineage_wf -t 20 -x fasta ./ ./genomes_checkm
+```
