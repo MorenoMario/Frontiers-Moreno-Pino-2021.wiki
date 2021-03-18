@@ -23,9 +23,15 @@ Generate an anvi’o genomes storage
 ```
 anvi-gen-genomes-storage --external-genomes genome_path --gene-caller prodigal -o all_bact-GENOMES.db
 ```
+## Results summary?
 
-```
-* C1 is stored with 4,287 genes (1 of which were partial)
+<details><summary>CLICK ME</summary>
+<p>
+
+#### yes, even hidden code blocks!
+
+```python
+print("* C1 is stored with 4,287 genes (1 of which were partial)
 * C10 is stored with 3,499 genes (1 of which were partial)                         
 * C11 is stored with 3,424 genes (1 of which were partial)                         
 * C12 is stored with 3,360 genes (27 of which were partial)                        
@@ -102,6 +108,12 @@ The new genomes storage ......................: all_bact-GENOMES.db (v7, signatu
                                                 hashe71e141e)
 Number of genomes ............................: 72 (internal: 0, external: 72)
 Number of gene calls .........................: 246,955
-Number of partial gene calls .................: 2,816
+Number of partial gene calls .................: 2,816")
+```
+
+</p>
+</details>
+```
+
 
 ```
