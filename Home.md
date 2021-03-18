@@ -112,5 +112,7 @@ Number of partial gene calls .................: 2,816")
 </p>
 </details>
 
+Export the sequences of the gene calls from a contigs-db
 ```
-
+for sample in `cat genome_list`; do anvi-get-sequences-for-gene-calls -c $sample --get-aa-sequences -o $sample.fa; done
+```
