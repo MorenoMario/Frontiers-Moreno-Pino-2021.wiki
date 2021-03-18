@@ -1,24 +1,23 @@
 # Pipeline used in Frontiers-Moreno-Pino-2021.
 
-Get the list  of genomes used to generate "list_genomes" file
+- Get the list  of genomes used to generate "list_genomes" file
 
 ```
 ls > list_genome
 ```
 
-Use only the longest contigs >500 bp
+-Use only the longest contigs >500 bp
 
 ```
 for sample in `cat list_genomes`; do anvi-script-reformat-fasta $sample --output-file $sample.fix -l 500 --simplify-names;done
 ```
 
-Set genomes (>500 pb contigs) for anvi'o-database
+-Set genomes (>500 pb contigs) for anvi'o-database
 
 ```
 for sample in `cat list_genomes`; do anvi-gen-contigs-database -f $sample -o $sample.db -n "genomes db" ;done
 ```
-
-Generate an anvi’o genomes storage
+-Generate an anvi’o genomes storage
 
 ```
 anvi-gen-genomes-storage --external-genomes genome_path --gene-caller prodigal -o all_bact-GENOMES.db
@@ -112,7 +111,8 @@ Number of partial gene calls .................: 2,816")
 </p>
 </details>
 
-Export the sequences of the gene calls from a contigs-db
+-Export the sequences of the gene calls from a contigs-db
+
 ```
 for sample in `cat genome_list`; do anvi-get-sequences-for-gene-calls -c $sample --get-aa-sequences -o $sample.fa; done
 ```
