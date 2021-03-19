@@ -125,8 +125,14 @@ for sample in `cat genome_call_list`; do /media/disk2/software/eggnog-mapper/ema
 ```
  anvi-setup-ncbi-cogs --reset  --just-do-it -T 40
 ```
-- Run "sh anvi-script-run-eggnog-mapper" 
+- Run "anvi-script-run-eggnog-mapper.sh" 
+
 ```
+nano anvi-script-run-eggnog-mapper.sh
+
+#!/bin/sh
+anvi-script-run-eggnog-mapper -c ../02_contig_db/C10.fasta.fix.db --annotation C10_call_fix.fasta.eggnog.emapper.annotations --use-version 2.0.1
+
 sh anvi-script-run-eggnog-mapper.sh
 ```
 
