@@ -24,9 +24,9 @@ anvi-gen-genomes-storage --external-genomes genome_path --gene-caller prodigal -
 ```
 ### Results summary
 
-<details><summary>Click me</summary>
+<details><summary>anvi-gen-genomes-storage output</summary>
 
-print("* C1 is stored with 4,287 genes (1 of which were partial)
+* C1 is stored with 4,287 genes (1 of which were partial)
 * C10 is stored with 3,499 genes (1 of which were partial)                         
 * C11 is stored with 3,424 genes (1 of which were partial)                         
 * C12 is stored with 3,360 genes (27 of which were partial)                        
@@ -104,7 +104,6 @@ The new genomes storage ......................: all_bact-GENOMES.db (v7, signatu
 Number of genomes ............................: 72 (internal: 0, external: 72)
 Number of gene calls .........................: 246,955
 Number of partial gene calls .................: 2,816")")
-
 </details>
 
 - Export the sequences of the gene calls from a contigs-db
