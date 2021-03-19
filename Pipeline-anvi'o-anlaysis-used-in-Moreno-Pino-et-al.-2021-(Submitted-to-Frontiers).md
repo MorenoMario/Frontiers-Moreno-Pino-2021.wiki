@@ -120,9 +120,22 @@ for sample in `cat genome_list`; do sed 's/>/>g/gi' $sample > $sample.fix.fasta;
 ```
 for sample in `cat genome_call_list`; do /media/disk2/software/eggnog-mapper/emapper.py -i $sample --output $sample.eggnog -m diamond --cpu 32 ; done
 ```
+- Download and reformat. cogs db for anvio
+
+```
+ anvi-setup-ncbi-cogs --reset  --just-do-it -T 40
+```
+- Run "sh anvi-script-run-eggnog-mapper" 
+```
+sh anvi-script-run-eggnog-mapper.sh
+```
+
+- Run CheckM to estimate the Completeness and Contamination of genomes.
+
 ```
 checkm lineage_wf -t 20 -x fasta ./ ./genomes_checkm
 ```
+
 
 ### Output checkM?
 
