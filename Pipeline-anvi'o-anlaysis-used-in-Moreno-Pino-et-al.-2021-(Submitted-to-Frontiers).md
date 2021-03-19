@@ -133,7 +133,7 @@ checkm lineage_wf -t 20 -x fasta ./ ./genomes_checkm
 <details>
   <summary>Click to expand!</summary>
 
-|Bin Id|Marker<br />lineage|# genomes|# markers|# marker<br />sets|0|1|2|3|4|5+|Completeness|Contamination|Strain<br />heterogeneity|
+|Bin Id|Marker<br />lineage|genomes|markers|marker<br />sets|0|1|2|3|4|5+|Completeness|Contamination|Strain<br />heterogeneity|
 | :---  | :---  | :--- | :--- | :--- | :---  | :---  | :--- | :--- | :--- |:--- |:--- |
 | E16_2|s__algicola (UID2846)|47|571|303|2|563|6|0|0|0|99.50|1.48|0.00|
 | E16_7|f__Micrococcaceae (UID1623)|39|457|218|7|446|4|0|0|0|98.88|1.44|0.00          
