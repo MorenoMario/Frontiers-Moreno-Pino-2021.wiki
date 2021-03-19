@@ -145,7 +145,11 @@ C10	/media/disk1/1_data_tesis/2_genomas/02_anvio/02_contig_db/C10.fasta.fix.db
 .
 anvi-gen-genomes-storage --external-genomes genome_path_all --gene-caller prodigal -o all_bact-GENOMES.db
 ```
+- Run "anvi-pan-genome " to perform pangenome analysis
+```
 
+anvi-pan-genome -g /media/disk1/1_data_tesis/2_genomas/02_anvio/06_anvi_gen_genome_storage_cat/all_bact-GENOMES.db --project-name "all_genome_pan" --output-dir all_pan_blast  --num-threads 60 --minbit 0.5 --mcl-inflation 0.1 --use-ncbi-blast
+```
 
 
 - Run CheckM to estimate the Completeness and Contamination of genomes.
