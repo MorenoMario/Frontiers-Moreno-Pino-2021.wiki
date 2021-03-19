@@ -144,6 +144,9 @@ C10	/media/disk1/1_data_tesis/2_genomas/02_anvio/02_contig_db/C10.fasta.fix.db
 .
 .
 anvi-gen-genomes-storage --external-genomes genome_path_all --gene-caller prodigal -o all_bact-GENOMES.db
+anvi-gen-genomes-storage --external-genomes ../06_anvi_gen_genome_storage_cat/genome_path_spo --gene-caller prodigal -o spo_bact-GENOMES.db
+anvi-gen-genomes-storage --external-genomes ../06_anvi_gen_genome_storage_cat/genome_path_nes --gene-caller prodigal -o nest_bact-GENOMES.db
+anvi-gen-genomes-storage --external-genomes ../06_anvi_gen_genome_storage_cat/genome_path_cel --gene-caller prodigal -o cel_bact-GENOMES.db
 ```
 - Run "anvi-pan-genome " to perform pangenome analysis
 ```
