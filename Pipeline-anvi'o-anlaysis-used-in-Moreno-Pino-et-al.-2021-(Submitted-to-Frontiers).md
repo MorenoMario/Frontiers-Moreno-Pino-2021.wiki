@@ -22,7 +22,7 @@ for sample in `cat list_genomes`; do anvi-gen-contigs-database -f $sample -o $sa
 ```
 anvi-gen-genomes-storage --external-genomes genome_path --gene-caller prodigal -o all_bact-GENOMES.db
 ```
-## Results summary
+### Results summary
 
 <details><summary>Click me</summary>
 <p>
@@ -128,15 +128,21 @@ for sample in `cat genome_call_list`; do /media/disk2/software/eggnog-mapper/ema
 checkm lineage_wf -t 20 -x fasta ./ ./genomes_checkm
 ```
 
-## collapsible markdown?
+### Output checkM?
 
 <details><summary>CLICK ME</summary>
 <p>
 
-#### yes, even hidden code blocks!
-
 ```python
-print("")
+print("
+|Bin Id|Marker<br />lineage|# genomes|# markers|# marker<br />sets|0|1|2|3|4|5+|Completeness|Contamination|Strain<br />heterogeneity|
+| :---  | :---  | :--- | :--- | :--- | :---  | :---  | :--- | :--- | :--- |:--- |:--- |
+| E16_2|s__algicola (UID2846)|47|571|303|2|563|6|0|0|0|99.50|1.48|0.00|
+| E16_7|f__Micrococcaceae (UID1623)|39|457|218|7|446|4|0|0|0|98.88|1.44|0.00          
+| E16_8|c__Bacilli (UID259)|750|275|151|2|268|5|0|0|0|98.68|2.54|0.00          
+| E16_3|c__Bacilli (UID259)|750|275|151|2|268|5|0|0|0|98.68|2.21|0.00          
+|E16_10|f__Micrococcaceae (UID1623)|39|457|218|8|445|4|0|0|0|98.42|1.44|0.00|	
+")
 ```
 
 </p>
