@@ -139,5 +139,4 @@ checkm lineage_wf -t 20 -x fasta ./ ./genomes_checkm
 | E16_8|c__Bacilli (UID259)|750|275|151|2|268|5|0|0|0|98.68|2.54|0.00          
 | E16_3|c__Bacilli (UID259)|750|275|151|2|268|5|0|0|0|98.68|2.21|0.00          
 |E16_10|f__Micrococcaceae (UID1623)|39|457|218|8|445|4|0|0|0|98.42|1.44|0.00|	
-
 </details>
