@@ -152,15 +152,29 @@ anvi-gen-genomes-storage --external-genomes ../06_anvi_gen_genome_storage_cat/ge
 ```
 
 - anvi-pan-genome -g /media/disk1/1_data_tesis/2_genomas/02_anvio/06_anvi_gen_genome_storage_cat/all_bact-GENOMES.db --project-name "all_genome_pan" --output-dir all_pan_blast  --num-threads 60 --minbit 0.5 --mcl-inflation 0.1 --use-ncbi-blast
-- anvi-pan-genome -g /media/disk1/1_data_tesis/2_genomas/02_anvio/07_anvi_pan_genome/nest_bact-GENOMES.db --project-name "all_genome_pan" --output-dir nest_pan_blast  --num-threads 60 --minbit 0.5 --mcl-inflation 0.1 --use-ncbi-blast
+- anvi-pan-genome -g /media/disk1/1_data_tesis/2_genomas/02_anvio/07_anvi_pan_genome/nest_bact-GENOMES.db --project-name "nest_genome_pan" --output-dir neste_pan_blast  --num-threads 60 --minbit 0.5 --mcl-inflation 0.1 --use-ncbi-blast
 - anvi-pan-genome -g /media/disk1/1_data_tesis/2_genomas/02_anvio/07_anvi_pan_genome/cel_bact-GENOMES.db --project-name "cel_genome_pan" --output-dir cell_pan_blast  --num-threads 60 --minbit 0.5 --mcl-inflation 0.1 --use-ncbi-blast
-- 
-```
-- Compute ANIb
+- anvi-pan-genome -g /media/disk1/1_data_tesis/2_genomas/02_anvio/07_anvi_pan_genome/spo_bact-GENOMES.db --project-name "spo_genome_pan" --output-dir spor_pan_blast  --num-threads 60 --minbit 0.5 --mcl-inflation 0.1 --use-ncbi-blast
 
 ```
-anvi-compute-genome-similarity -e ../06_anvi_gen_genome_storage_cat/genome_path_nes --output-dir ./ANI_cel --num-threads 3 --pan-db ../07_anvi_pan_genome/nest_pan_blast/all_genome_pan-PAN.db --method ANIb
+- Run ANIb
+
 ```
+#!/bin/sh
+anvi-compute-genome-similarity -e ../06_anvi_gen_genome_storage_cat/genome_path_cel --output-dir ./ANI_cel --num-threads 3 --pan-db ../07_anvi_pan_genome/cell_pan_blast/cel_genome_pan-PAN.db --method ANIb
+anvi-compute-genome-similarity -e ../06_anvi_gen_genome_storage_cat/genome_path_nes --output-dir ./ANI_nes --num-threads 3 --pan-db ../07_anvi_pan_genome/neste_pan_blast/nest_genome_pan-PAN.db --method ANIb
+anvi-compute-genome-similarity -e ../06_anvi_gen_genome_storage_cat/genome_path_spo --output-dir ./ANI_spo --num-threads 3 --pan-db ../07_anvi_pan_genome/spor_pan_blast/spo_genome_pan-PAN.db --method ANIb
+
+```
+- Add layers for subgroups
+```
+- anvi-import-misc-data -p ../07_anvi_pan_genome/all_pan_blast/all_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_all
+- anvi-import-misc-data -p ../07_anvi_pan_genome/spor_pan_blast/spo_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_spor
+- anvi-import-misc-data -p ../07_anvi_pan_genome/neste_pan_blast/nest_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_nest
+- anvi-import-misc-data -p ../07_anvi_pan_genome/cell_pan_blast/cel_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_cell
+
+```
+
 - Run CheckM to estimate the Completeness and Contamination of genomes.
 
 ```
