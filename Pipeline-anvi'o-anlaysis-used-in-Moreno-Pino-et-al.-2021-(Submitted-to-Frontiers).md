@@ -128,7 +128,7 @@ checkm lineage_wf -t 20 -x fasta ./ ./genomes_checkm
 
 <details>
   <summary>Table</summary>
-
+- Summary of checkM output
 | Bin Id | Marker<br />lineage | genomes | markers | marker<br />sets | 0 | 1 | 2 |3 | 4 | 5+ | Completeness | Contamination | Strain<br />heterogeneity |
 | :---  | :---  | :--- | :--- | :--- | :---  | :---  | :--- | :--- | :--- |:--- |:--- |:--- |:--- |
 | E16_2|s__algicola (UID2846)|47|571|303|2|563|6|0|0|0|99.50|1.48|0.00|
@@ -139,10 +139,4 @@ checkm lineage_wf -t 20 -x fasta ./ ./genomes_checkm
 
 <details>
 
-  <summary>Table</summary>
-
-| variable | example |
-|---------|----------|
-| abc | 123 |
-
-</details>
+ 
