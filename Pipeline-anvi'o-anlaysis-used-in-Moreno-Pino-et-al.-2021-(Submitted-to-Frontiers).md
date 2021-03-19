@@ -130,7 +130,8 @@ checkm lineage_wf -t 20 -x fasta ./ ./genomes_checkm
 
 ### Output checkM?
 
-<details><summary>Open to view Data Dictionary</summary>
+<details>
+  <summary>Click to expand!</summary>
 
 |Bin Id|Marker<br />lineage|# genomes|# markers|# marker<br />sets|0|1|2|3|4|5+|Completeness|Contamination|Strain<br />heterogeneity|
 | :---  | :---  | :--- | :--- | :--- | :---  | :---  | :--- | :--- | :--- |:--- |:--- |
