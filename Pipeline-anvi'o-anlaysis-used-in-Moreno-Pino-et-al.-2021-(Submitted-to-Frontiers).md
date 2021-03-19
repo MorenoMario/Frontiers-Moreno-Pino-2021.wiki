@@ -134,12 +134,20 @@ anvi-script-run-eggnog-mapper -c ../02_contig_db/C10.fasta.fix.db --annotation C
 
 sh anvi-script-run-eggnog-mapper.sh
 ```
+- Run "anvi-gen-genomes-storage" using
+
+```
+anvi-gen-genomes-storage --external-genomes genome_path_all --gene-caller prodigal -o all_bact-GENOMES.db
+```
 
 - Run CheckM to estimate the Completeness and Contamination of genomes.
 
 ```
 checkm lineage_wf -t 20 -x fasta ./ ./genomes_checkm
 ```
+
+
+
 
 
 ### Output checkM?
