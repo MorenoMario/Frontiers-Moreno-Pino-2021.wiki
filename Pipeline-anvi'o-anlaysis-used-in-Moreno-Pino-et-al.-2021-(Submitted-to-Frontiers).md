@@ -127,3 +127,17 @@ for sample in `cat genome_call_list`; do /media/disk2/software/eggnog-mapper/ema
 ```
 checkm lineage_wf -t 20 -x fasta ./ ./genomes_checkm
 ```
+
+## collapsible markdown?
+
+<details><summary>CLICK ME</summary>
+<p>
+
+#### yes, even hidden code blocks!
+
+```python
+print("")
+```
+
+</p>
+</details>
