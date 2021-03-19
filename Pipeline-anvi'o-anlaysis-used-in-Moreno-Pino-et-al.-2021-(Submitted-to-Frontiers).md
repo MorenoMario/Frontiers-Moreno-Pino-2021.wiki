@@ -151,7 +151,10 @@ anvi-gen-genomes-storage --external-genomes ../06_anvi_gen_genome_storage_cat/ge
 - Run "anvi-pan-genome " to perform pangenome analysis
 ```
 
-anvi-pan-genome -g /media/disk1/1_data_tesis/2_genomas/02_anvio/06_anvi_gen_genome_storage_cat/all_bact-GENOMES.db --project-name "all_genome_pan" --output-dir all_pan_blast  --num-threads 60 --minbit 0.5 --mcl-inflation 0.1 --use-ncbi-blast
+> anvi-pan-genome -g /media/disk1/1_data_tesis/2_genomas/02_anvio/06_anvi_gen_genome_storage_cat/all_bact-GENOMES.db --project-name "all_genome_pan" --output-dir all_pan_blast  --num-threads 60 --minbit 0.5 --mcl-inflation 0.1 --use-ncbi-blast
+> anvi-pan-genome -g /media/disk1/1_data_tesis/2_genomas/02_anvio/07_anvi_pan_genome/nest_bact-GENOMES.db --project-name "all_genome_pan" --output-dir nest_pan_blast  --num-threads 60 --minbit 0.5 --mcl-inflation 0.1 --use-ncbi-blast
+>
+>
 ```
 
 
