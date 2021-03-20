@@ -181,6 +181,15 @@ anvi-import-misc-data -p ../07_anvi_pan_genome/cell_pan_blast/cel_genome_pan-PAN
 ```
 anvi-compute-functional-enrichment -p ../07_anvi_pan_genome/all_pan_blast/all_genome_pan-PAN.db -g ../06_anvi_gen_genome_storage_cat/all_bact-GENOMES.db --category lifestyle --annotation-source EGGNOG_BACT --output-file all-pan-enriched-functions-associated-three_VF.txt --functional-occurrence-table-output all_pan-enriched-functions
 
+<details>
+  <summary>Summary of checkM output</summary>
+Config Error: Your favorite functional annotation source 'EGGNOG_BACTa' does not seem to be   
+              among one of the sources that are available to you. Here are the ones you should
+              choose from: EGGNOG_BiGG_REACTIONS, EGGNOG_BACT, EGGNOG_EC_NUMBER, EGGNOG_BRITE,
+              EGGNOG_GENE_FUNCTION_NAME, EGGNOG_CAZy, EGGNOG_GO_TERMS, EGGNOG_BEST_TAX,       
+              EGGNOG_KEGG_TC, EGGNOG_KEGG_KO, EGGNOG_KEGG_MODULE, EGGNOG_KEGG_PATHWAYS. 
+</details>
+
 
 ```
 - Run CheckM to estimate the Completeness and Contamination of genomes.
