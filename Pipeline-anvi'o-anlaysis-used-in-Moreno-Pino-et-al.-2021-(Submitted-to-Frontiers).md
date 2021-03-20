@@ -168,10 +168,12 @@ anvi-compute-genome-similarity -e ../06_anvi_gen_genome_storage_cat/genome_path_
 ```
 - Add layers for subgroups
 ```
-- anvi-import-misc-data -p ../07_anvi_pan_genome/all_pan_blast/all_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_all
-- anvi-import-misc-data -p ../07_anvi_pan_genome/spor_pan_blast/spo_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_spor
-- anvi-import-misc-data -p ../07_anvi_pan_genome/neste_pan_blast/nest_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_nest
-- anvi-import-misc-data -p ../07_anvi_pan_genome/cell_pan_blast/cel_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_cell
+#!/bin/sh
+
+anvi-import-misc-data -p ../07_anvi_pan_genome/all_pan_blast/all_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_all
+anvi-import-misc-data -p ../07_anvi_pan_genome/spor_pan_blast/spo_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_spor
+anvi-import-misc-data -p ../07_anvi_pan_genome/neste_pan_blast/nest_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_nest
+anvi-import-misc-data -p ../07_anvi_pan_genome/cell_pan_blast/cel_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_cell
 
 ```
 
