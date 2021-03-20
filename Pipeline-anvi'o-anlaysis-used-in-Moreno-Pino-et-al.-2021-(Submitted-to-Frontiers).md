@@ -176,7 +176,13 @@ anvi-import-misc-data -p ../07_anvi_pan_genome/neste_pan_blast/nest_genome_pan-P
 anvi-import-misc-data -p ../07_anvi_pan_genome/cell_pan_blast/cel_genome_pan-PAN.db -t layers --just-do-it /media/disk1/1_data_tesis/2_genomas/02_anvio/09_funct-enrich/layers_cell
 
 ```
+- Compute functional enrichment
 
+```
+anvi-compute-functional-enrichment -p ../07_anvi_pan_genome/all_pan_blast/all_genome_pan-PAN.db -g ../06_anvi_gen_genome_storage_cat/all_bact-GENOMES.db --category lifestyle --annotation-source EGGNOG_BACT --output-file all-pan-enriched-functions-associated-three_VF.txt --functional-occurrence-table-output all_pan-enriched-functions
+
+
+```
 - Run CheckM to estimate the Completeness and Contamination of genomes.
 
 ```
