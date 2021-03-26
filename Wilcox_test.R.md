@@ -18,7 +18,7 @@ test <- read.delim(file = "rm_syst.txt", row.names = 1)
 
 my_data <- data.frame( 
   group = rep(c(test$style)),
-    adapt = c(test$TA.system)
+    adapt = c(test$TA)
 )
 #test de homocedasticidad (varianza sea igual en los dos grupos)
 #p-value greater than 0.05, indicating that there is no significant difference between the group variances
@@ -46,6 +46,11 @@ gbox<- ggboxplot(my_data, x = "group", y = "adapt",
           ylab = "gene number", xlab = "Groups")
 gbox
 
+#Determinar la distribución normal de los datos
+#value of the Shapiro-Wilk Test is greater than 0.05, the data is normal.
+
+shapiro.test(subset(test, test$style == "Associated")$Restriction)
+shapiro.test(subset(test, test$style == "free")$Restriction)
 
 #Confirmacion visual de la distribución normal de los datos
 
@@ -84,6 +89,12 @@ wilcox_effsize(data = my_data,
 #The interpretation values for r commonly in published litterature 
 #and on the internet are: 0.10 - < 0.3 (small effect)
 #0.30 - < 0.5 (moderate effect) and >= 0.5 (large effect).
+
+
+
+####
+
+
 
 
 
